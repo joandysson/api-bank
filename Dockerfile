@@ -1,4 +1,4 @@
-FROM php:8.0-apache
+FROM php:8.4-apache
 
 RUN docker-php-ext-install pdo pdo_mysql
 RUN set -eux; apt-get update; apt-get install -y git;
